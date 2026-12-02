@@ -24,7 +24,7 @@ Use this skill whenever the human owner teaches, corrects, or defines how the ag
    - **Never** create `references/`, `assets/`, `templates/`, `examples/`, or `scripts/` subdirectories inside crafted skills.
    - Inline any prompt snippets, JSON schemas, CLI commands, or short helper scripts directly as fenced code blocks inside `SKILL.md` so exporting or migrating the skill is always a **single `.md` file copy**.
 2. **One Topic = One Self-Contained `SKILL.md` (Never Overwrite Repo-Managed Skills)**:
-   - Never overwrite git-cloned or repo-installed engine skills (such as `~/.whatsapp-ai-agent/skills/whatsapp-ai-agent-gateway/SKILL.md`, which gets overwritten when reinstalling updates from GitHub).
+   - Never overwrite git-cloned or repo-installed skills (such as `~/.whatsapp-ai-agent/skills/whatsapp-reply-guideline/SKILL.md`, `~/.whatsapp-ai-agent/skills/skill-crafter/SKILL.md`, or `~/.whatsapp-ai-agent/skills/whatsapp-ai-agent-gateway/SKILL.md`, which get overwritten when reinstalling updates from GitHub).
    - Store owner-taught rules in dedicated user-owned topic skills:
      - **WhatsApp Agent Usage, Reply Rules & Contacts** -> `~/.whatsapp-ai-agent/skills/whatsapp-agent-rules/SKILL.md`
      - **Other Domains / Workflows** -> `~/.whatsapp-ai-agent/skills/<topic>-rules/SKILL.md` (lowercase kebab-case slug, e.g. `billing-rules`, `deployment-rules`).
