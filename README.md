@@ -30,7 +30,7 @@ cd ~
 if [ -d ~/whatsapp-ai-agent ]; then
   cd ~/whatsapp-ai-agent && git pull
 else
-  git clone https://github.com/abbyabby3366/whatsapp-agent-hermes.git ~/whatsapp-ai-agent
+  git clone https://github.com/abbyabby3366/whatsapp-agent-setup.git ~/whatsapp-ai-agent
   cd ~/whatsapp-ai-agent
 fi
 
