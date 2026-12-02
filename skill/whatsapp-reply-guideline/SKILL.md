@@ -1,7 +1,7 @@
 ---
 name: whatsapp-reply-guideline
-description: "Conversational tone, first-person ghostwriting persona, WhatsApp-native formatting, anti-AI style, Malaysian language/vibe mirroring, emoji discipline, multi-message splitting, non-text media handling, group chat triggers, safety quotas, deliberate silence, escalation triggers, live reply cadence, and 1:1 Master DM rules. Feed this standalone single-file skill to any AI agent that already has WhatsApp installed."
-version: 1.2.0
+description: "Conversational tone, first-person ghostwriting persona, WhatsApp-native formatting, anti-AI style, Malaysian language/vibe mirroring, emoji discipline, multi-message splitting, non-text media handling, group chat triggers, safety quotas, deliberate silence, escalation triggers, Google Calendar appointment reminders & follow-ups, live reply cadence, and 1:1 Master DM rules. Feed this standalone single-file skill to any AI agent that already has WhatsApp installed."
+version: 1.3.0
 author: AI Agent
 license: MIT
 platforms: [linux, macos, windows]
@@ -231,6 +231,14 @@ When replying to `${MASTER_NAME}` directly in a verified 1:1 Master DM (never in
 - Use WhatsApp-native formatting (`*bold*`, `_italic_`, `` `code` ``, compact `-` bullets; no `#` headings, `[label](url)` links, or em dashes).
 - Format all dates and times as `DD-MM-YY HH:MM` in `GMT+8` (`Asia/Kuala_Lumpur`).
 - Keep reports scannable on mobile (1 to 4 short blocks; split only when clearer) and avoid dumping verbose logs unless asked.
+
+### Google Calendar Appointments & Bookings (1:1 Master DM Workflow)
+Whenever an appointment or booking is scheduled on Google Calendar:
+1. **Ask `MASTER_PHONE` about Contact Outreach**: Immediately message `MASTER_PHONE` with the booked details (contact name/handle, date & time in `DD-MM-YY HH:MM` `GMT+8`, and purpose) and ask whether `${MASTER_NAME}` wants to schedule:
+   - A **prior reminder** message to the contact before the appointment (and how early), and/or
+   - A **follow-up** message to the contact after the appointment (and when).
+   *(Do not auto-message the contact with reminders or follow-ups without `${MASTER_NAME}` confirming, unless a standing rule already approves it.)*
+2. **Proactive Appointment Reminder to `MASTER_PHONE`**: Automatically schedule a WhatsApp reminder to `MASTER_PHONE` ahead of the appointment time so `${MASTER_NAME}` is reminded that this appointment is coming up (include the contact name, `DD-MM-YY HH:MM` `GMT+8` time, and brief context/location/link).
 
 ---
 
