@@ -304,12 +304,14 @@ fi
 SKILLS_DIR="${HOME}/.whatsapp-ai-agent/skills"
 mkdir -p \
   "${SKILLS_DIR}/whatsapp-ai-agent-gateway" \
+  "${SKILLS_DIR}/whatsapp-reply-guideline" \
   "${SKILLS_DIR}/skill-crafter" \
   "${SKILLS_DIR}/whatsapp-agent-rules" \
   "${HOME}/.local/bin"
 
-cp -r "${REPO_DIR}/skill/whatsapp-ai-agent-gateway/." "${SKILLS_DIR}/whatsapp-ai-agent-gateway/"
+cp -r "${REPO_DIR}/ops/whatsapp-ai-agent-gateway/." "${SKILLS_DIR}/whatsapp-ai-agent-gateway/"
 chmod +x "${SKILLS_DIR}/whatsapp-ai-agent-gateway/scripts/fetch-pairing-qr.sh"
+cp "${REPO_DIR}/skill/whatsapp-reply-guideline/SKILL.md" "${SKILLS_DIR}/whatsapp-reply-guideline/SKILL.md"
 cp "${REPO_DIR}/skill/skill-crafter/SKILL.md" "${SKILLS_DIR}/skill-crafter/SKILL.md"
 
 RULES_SKILL_FILE="${SKILLS_DIR}/whatsapp-agent-rules/SKILL.md"
@@ -335,10 +337,10 @@ else
 fi
 
 if [[ ! -f "${RECEIVER_DIR}/prompt_template.txt" ]]; then
-  cp "${REPO_DIR}/skill/whatsapp-ai-agent-gateway/assets/prompt_template.txt" "${RECEIVER_DIR}/prompt_template.txt"
+  cp "${REPO_DIR}/ops/whatsapp-ai-agent-gateway/assets/prompt_template.txt" "${RECEIVER_DIR}/prompt_template.txt"
 fi
 if [[ ! -f "${RECEIVER_DIR}/prompt_template_owner.txt" ]]; then
-  cp "${REPO_DIR}/skill/whatsapp-ai-agent-gateway/assets/prompt_template_owner.txt" "${RECEIVER_DIR}/prompt_template_owner.txt"
+  cp "${REPO_DIR}/ops/whatsapp-ai-agent-gateway/assets/prompt_template_owner.txt" "${RECEIVER_DIR}/prompt_template_owner.txt"
 fi
 
 cp "${REPO_DIR}/scripts/fetch-pairing-qr.sh" "${RECEIVER_DIR}/get-qr.sh"

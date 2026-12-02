@@ -129,7 +129,7 @@ export function buildReceiverConfig(overrides: Partial<ReceiverConfig> = {}): Re
     path.dirname(fileURLToPath(import.meta.url)),
     '..',
     '..',
-    'skill',
+    'ops',
     'whatsapp-ai-agent-gateway',
     'assets'
   );

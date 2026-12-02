@@ -94,7 +94,7 @@ wa-flow contacts | show <key> | open <key> "<item>" | close <key> "<item>" | fac
 
 ## Configuration (`.env` & `receiver.env`)
 
-See [`.env.example`](.env.example) for gateway settings, [`receiver.env.example`](receiver.env.example) for built-in receiver settings, and [`skill/whatsapp-ai-agent-gateway/references/deployment-and-env.md`](skill/whatsapp-ai-agent-gateway/references/deployment-and-env.md) for the full tunables table:
+See [`.env.example`](.env.example) for gateway settings, [`receiver.env.example`](receiver.env.example) for built-in receiver settings, and [`ops/whatsapp-ai-agent-gateway/references/deployment-and-env.md`](ops/whatsapp-ai-agent-gateway/references/deployment-and-env.md) for the full tunables table:
 
 | Variable | Default | Meaning |
 | --- | --- | --- |
@@ -172,6 +172,7 @@ Errors always come back as JSON `{ "success": false, "error": "..." }` with a ma
 
 ## Skills & Demo
 
-- Operational gateway skill: [`skill/whatsapp-ai-agent-gateway/SKILL.md`](skill/whatsapp-ai-agent-gateway/SKILL.md) (with prompt templates, contracts, and references in [`skill/whatsapp-ai-agent-gateway/`](skill/whatsapp-ai-agent-gateway/))
+- Standalone conversational tone & reply guideline skill: [`skill/whatsapp-reply-guideline/SKILL.md`](skill/whatsapp-reply-guideline/SKILL.md) (single-file skill for agents that already have WhatsApp installed)
 - Single-file skill-persistence meta-skill: [`skill/skill-crafter/SKILL.md`](skill/skill-crafter/SKILL.md)
+- Operational gateway & receiver DevOps skill: [`ops/whatsapp-ai-agent-gateway/SKILL.md`](ops/whatsapp-ai-agent-gateway/SKILL.md) (with prompt templates, contracts, and references in [`ops/whatsapp-ai-agent-gateway/`](ops/whatsapp-ai-agent-gateway/))
 - Minimal Node.js demo webhook receiver: [`examples/ai_agent_demo.ts`](examples/ai_agent_demo.ts)
